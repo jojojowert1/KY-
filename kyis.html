@@ -1,0 +1,266 @@
+<!DOCTYPE HTML>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>KY INDIE SOUND</title>
+  <meta name="description" content="KY INDIE SOUND LABEL"/>
+  <meta property="og:title" content="KY INDIE SOUND"/>
+  <meta property="og:description" content="Independent music label"/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:url" content="https://kyislabel.carrd.co"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    :root{
+      --paper:#fafafa;--white:#fff;--hairline:#ebebeb;--obsidian:#171717;
+      --charcoal:#4d4d4d;--stone:#666;--smoke:#a8a8a8;--carbon:#000;
+      --font-sans:Inter,system-ui,-apple-system,sans-serif;
+      --font-mono:'JetBrains Mono',ui-monospace,monospace;
+      --radius:6px;
+    }
+    html{font-size:16px}
+
+    body{
+      font-family:var(--font-sans);font-weight:400;
+      background:var(--paper);color:var(--obsidian);
+      min-height:100dvh;
+      display:flex;flex-direction:column;align-items:center;
+      -webkit-font-smoothing:antialiased;
+      position:relative;
+      overflow-x:hidden;
+    }
+
+    body::before{
+      content:'';position:fixed;inset:0;
+      opacity:0.035;
+      background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+      background-repeat:repeat;
+      background-size:256px 256px;
+      pointer-events:none;z-index:0;
+    }
+
+    .wrapper{
+      width:100%;max-width:480px;
+      padding:80px 24px 60px;
+      display:flex;flex-direction:column;align-items:center;
+      position:relative;z-index:1;
+    }
+
+    .logo-wrap{position:relative;margin-bottom:36px;}
+    .logo-img{
+      width:96px;height:96px;
+      border-radius:var(--radius);
+      object-fit:cover;display:block;
+      transition:transform 0.3s ease;
+      box-shadow:0 0 0 1px rgba(0,0,0,0.08);
+    }
+    .logo-wrap:hover .logo-img{transform:scale(1.04)}
+
+    .title{
+      font-family:var(--font-sans);font-weight:600;
+      font-size:clamp(1.7rem,4vw,2.1rem);
+      letter-spacing:-0.055em;line-height:1;
+      text-align:center;color:var(--obsidian);
+      margin-bottom:6px;
+    }
+
+    .title-accent{
+      font-weight:350;
+      font-size:clamp(0.3rem,0.8vw,0.45rem);
+      letter-spacing:0.25em;
+      color:var(--smoke);
+      display:block;
+      text-transform:uppercase;
+      margin-top:10px;
+    }
+
+    .eyebrow{
+      font-family:var(--font-mono);font-size:10px;
+      font-weight:500;text-transform:uppercase;
+      letter-spacing:0.08em;
+      color:var(--stone);text-align:center;
+      margin-bottom:40px;
+    }
+
+    .divider{
+      display:flex;align-items:center;gap:12px;
+      margin-bottom:32px;width:100%;
+    }
+    .divider-line{flex:1;height:1px;background:var(--hairline);}
+    .divider-dot{width:3px;height:3px;border-radius:50%;background:var(--smoke);flex-shrink:0;}
+    .divider-line:last-child{flex:1;}
+
+    .links{width:100%;display:flex;flex-direction:column;gap:6px;}
+
+    .link-btn{
+      display:flex;align-items:center;gap:12px;
+      width:100%;padding:13px 16px;
+      background:var(--white);
+      border:none;border-radius:var(--radius);
+      color:var(--obsidian);text-decoration:none;
+      font-size:0.875rem;font-weight:400;
+      letter-spacing:-0.01em;
+      transition:all 0.2s cubic-bezier(0.16,1,0.3,1);
+      cursor:pointer;
+      box-shadow:0 0 0 1px rgba(0,0,0,0.08);
+      position:relative;
+      overflow:hidden;
+    }
+    .link-btn::after{
+      content:'';position:absolute;inset:0;
+      background:var(--carbon);
+      opacity:0;
+      transition:opacity 0.25s ease;
+    }
+    .link-btn:hover::after{opacity:1;}
+    .link-btn:active{box-shadow:0 0 0 1px rgba(0,0,0,0.08);}
+
+    .link-btn > *{position:relative;z-index:1;}
+    .link-btn svg{width:16px;height:16px;flex-shrink:0;fill:var(--obsidian);opacity:0.4;transition:all 0.25s ease;}
+    .link-btn:hover svg{fill:var(--white);opacity:0.9;}
+    .link-btn .label{flex:1;text-align:left;font-size:0.8125rem;transition:color 0.25s ease;}
+    .link-btn:hover .label{color:var(--white);}
+    .link-btn .arrow{
+      font-family:var(--font-mono);font-size:11px;
+      color:var(--smoke);
+      transition:all 0.25s ease;
+      transform:translateX(0);
+    }
+    .link-btn:hover .arrow{color:var(--white);transform:translateX(4px);}
+
+    .social-row{
+      display:flex;gap:6px;
+      margin-top:32px;
+      flex-wrap:wrap;justify-content:center;
+    }
+    .social-link{
+      width:38px;height:38px;
+      display:flex;align-items:center;justify-content:center;
+      border-radius:var(--radius);
+      background:var(--white);
+      color:var(--smoke);
+      text-decoration:none;
+      transition:all 0.25s ease;
+      box-shadow:0 0 0 1px rgba(0,0,0,0.08);
+      position:relative;overflow:hidden;
+    }
+    .social-link::after{
+      content:'';position:absolute;inset:0;
+      background:var(--carbon);
+      opacity:0;transition:opacity 0.25s ease;
+    }
+    .social-link > svg{position:relative;z-index:1;width:14px;height:14px;fill:currentColor;}
+    .social-link:hover{color:var(--white);}
+    .social-link:hover::after{opacity:1;}
+
+    .footer{
+      margin-top:44px;
+      display:flex;flex-direction:column;align-items:center;gap:8px;
+    }
+    .footer-line{
+      font-family:var(--font-mono);font-size:9px;
+      color:var(--smoke);text-transform:uppercase;
+      letter-spacing:0.1em;text-align:center;
+    }
+    .footer-mark{
+      font-family:var(--font-mono);font-size:7px;
+      color:var(--hairline);letter-spacing:0.15em;
+    }
+
+    .anim{opacity:0;transform:translateY(14px);transition:all 0.5s cubic-bezier(0.16,1,0.3,1);}
+    .anim.show{opacity:1;transform:translateY(0);}
+    .d01{transition-delay:0.03s}.d02{transition-delay:0.06s}.d03{transition-delay:0.09s}
+    .d04{transition-delay:0.12s}.d05{transition-delay:0.15s}.d06{transition-delay:0.18s}
+    .d07{transition-delay:0.21s}.d08{transition-delay:0.24s}.d09{transition-delay:0.27s}
+    .d10{transition-delay:0.3s}.d11{transition-delay:0.33s}.d12{transition-delay:0.36s}
+    .d13{transition-delay:0.39s}
+
+    @media(max-width:480px){
+      .wrapper{padding:48px 20px 40px;max-width:100%;}
+      .logo-img{width:80px;height:80px;}
+    }
+    @media(prefers-reduced-motion){
+      .anim{opacity:1;transform:none;}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrapper">
+    <div class="logo-wrap anim d01">
+      <img class="logo-img" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/4gHYSUNDX1BST0ZJTEUAAQEAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADb/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDL/2wBDAQkJCQwLDBgNDRgyIRwhMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjL/wAARCADhAOEDAREAAhEBAxEB/8QAHAABAAIDAQEBAAAAAAAAAAAAAAYHAQQFAwII/8QAOhAAAgEDAgUCBAQDBwUBAAAAAAECAwQFBhEHEiExQVFhExRxgSIyQpEVobEXI2JzgpLwMzRUY6LB/8QAFgEBAQEAAAAAAAAAAAAAAAAAAAEC/8QAGBEBAQEBAQAAAAAAAAAAAAAAAAABEBH/2gAMAwEAAhEDEQA/AL4MtgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD/9k=" alt="KY INDIE SOUND"/>
+    </div>
+
+    <p class="eyebrow anim d02">▲ Enter the sound</p>
+    <h1 class="title anim d03">KY INDIE SOUND</h1>
+
+    <div class="divider anim d04">
+      <span class="divider-line"></span>
+      <span class="divider-dot"></span>
+      <span class="divider-line"></span>
+    </div>
+
+    <div class="links" id="links"></div>
+
+    <div class="social-row anim d12" id="socialRow"></div>
+
+    <div class="footer anim d13">
+      <span class="footer-line">Kyrgyzstan · Independent</span>
+      <span class="footer-mark">▲ 2025</span>
+    </div>
+  </div>
+
+  <script>
+    const links = [
+      { label: 'Instagram', icon: 'instagram', url: 'https://www.instagram.com/kyindie_label/' },
+      { label: 'YouTube', icon: 'youtube', url: 'https://youtube.com/@kyindie_label' },
+      { label: 'TikTok', icon: 'tiktok', url: 'https://www.tiktok.com/@kyindie_label' },
+      { label: 'X (Twitter)', icon: 'x', url: 'https://x.com/kyindie_label' },
+      { label: 'Spotify', icon: 'spotify', url: 'https://open.spotify.com/user/31yonn5r3bp4573i3xua5e7js4tq' },
+      { label: 'BandLink', icon: 'globe', url: 'https://band.link/kyislabel' },
+      { label: 'Email for Demo', icon: 'email', url: 'mailto:kyislabel@example.com' },
+    ];
+    const socials = [
+      { icon: 'instagram', url: 'https://www.instagram.com/kyindie_label/' },
+      { icon: 'youtube', url: 'https://youtube.com/@kyindie_label' },
+      { icon: 'tiktok', url: 'https://www.tiktok.com/@kyindie_label' },
+      { icon: 'x', url: 'https://x.com/kyindie_label' },
+      { icon: 'spotify', url: 'https://open.spotify.com/user/31yonn5r3bp4573i3xua5e7js4tq' },
+      { icon: 'email', url: 'mailto:kyislabel@example.com' },
+    ];
+    const icons = {
+      instagram: '<svg viewBox="0 0 40 40"><path d="M20,7c4.2,0,4.7,0,6.3,0.1c1.5,0.1,2.3,0.3,3,0.5C30,8,30.5,8.3,31.1,8.9c0.5,0.5,0.9,1.1,1.2,1.8c0.2,0.5,0.5,1.4,0.5,3C33,15.3,33,15.8,33,20s0,4.7-0.1,6.3c-0.1,1.5-0.3,2.3-0.5,3c-0.3,0.7-0.6,1.2-1.2,1.8c-0.5,0.5-1.1,0.9-1.8,1.2c-0.5,0.2-1.4,0.5-3,0.5C24.7,33,24.2,33,20,33s-4.7,0-6.3-0.1c-1.5-0.1-2.3-0.3-3-0.5C10,32,9.5,31.7,8.9,31.1C8.4,30.6,8,30,7.7,29.3c-0.2-0.5-0.5-1.4-0.5-3C7,24.7,7,24.2,7,20s0-4.7,0.1-6.3c0.1-1.5,0.3-2.3,0.5-3C8,10,8.3,9.5,8.9,8.9C9.4,8.4,10,8,10.7,7.7c0.5-0.2,1.4-0.5,3-0.5C15.3,7.1,15.8,7,20,7zM20,4.3c-4.3,0-4.8,0-6.5,0.1c-1.6,0-2.8,0.3-3.8,0.7C8.7,5.5,7.8,6,6.9,6.9C6,7.8,5.5,8.7,5.1,9.7c-0.4,1-0.6,2.1-0.7,3.8c-0.1,1.7-0.1,2.2-0.1,6.5s0,4.8,0.1,6.5c0,1.6,0.3,2.8,0.7,3.8c0.4,1,0.9,1.9,1.8,2.8c0.9,0.9,1.7,1.4,2.8,1.8c1,0.4,2.1,0.6,3.8,0.7c1.6,0.1,2.2,0.1,6.5,0.1s4.8,0,6.5-0.1c1.6-0.1,2.9-0.3,3.8-0.7c1-0.4,1.9-0.9,2.8-1.8c0.9-0.9,1.4-1.7,1.8-2.8c0.4-1,0.6-2.1,0.7-3.8c0.1-1.6,0.1-2.2,0.1-6.5s0-4.8-0.1-6.5c-0.1-1.6-0.3-2.9-0.7-3.8c-0.4-1-0.9-1.9-1.8-2.8c-0.9-0.9-1.7-1.4-2.8-1.8c-1-0.4-2.1-0.6-3.8-0.7C24.8,4.3,24.3,4.3,20,4.3zM20,11.9c-4.5,0-8.1,3.7-8.1,8.1s3.7,8.1,8.1,8.1s8.1-3.7,8.1-8.1S24.5,11.9,20,11.9zM20,25.2c-2.9,0-5.2-2.3-5.2-5.2s2.3-5.2,5.2-5.2s5.2,2.3,5.2,5.2S22.9,25.2,20,25.2zM30.6,11.6c0,1-0.8,1.9-1.9,1.9c-1,0-1.9-0.8-1.9-1.9s0.8-1.9,1.9-1.9C29.8,9.7,30.6,10.5,30.6,11.6z"/></svg>',
+      youtube: '<svg viewBox="0 0 40 40"><path d="M24.3,27v4.2c0,0.9-0.3,1.3-0.8,1.3c-0.3,0-0.6-0.1-0.9-0.4v-6c0.3-0.3,0.6-0.4,0.9-0.4C24,25.6,24.3,26.1,24.3,27zM31.1,27v0.9h-1.8V27c0-0.9,0.3-1.4,0.9-1.4C30.8,25.6,31.1,26.1,31.1,27zM11.7,22.6h2.1v-1.9H7.6v1.9h2.1v11.4h2L11.7,22.6zM17.5,34.1h1.8v-9.9h-1.8v7.6c-0.4,0.6-0.8,0.8-1.1,0.8c-0.2,0-0.4-0.1-0.4-0.4c0,0,0-0.3,0-0.7v-7.3h-1.8V32c0,0.7,0.1,1.1,0.2,1.5c0.2,0.5,0.5,0.7,1.2,0.7c0.6,0,1.3-0.4,2-1.2L17.5,34.1zM26.1,31.1v-4c0-1-0.1-1.6-0.2-2c-0.2-0.7-0.7-1.1-1.4-1.1c-0.7,0-1.3,0.4-1.9,1.1v-4.4h-1.8v13.3h1.8v-1c0.6,0.7,1.2,1.1,1.9,1.1c0.7,0,1.2-0.4,1.4-1.1C26,32.7,26.1,32.1,26.1,31.1zM32.9,30.9v-0.3H31c0,0.7,0,1.1,0,1.2c-0.1,0.5-0.4,0.7-0.8,0.7c-0.6,0-0.9-0.5-0.9-1.4v-1.7h3.6v-2.1c0-1.1-0.2-1.8-0.5-2.3c-0.5-0.7-1.2-1-2.1-1c-0.9,0-1.6,0.3-2.1,1c-0.4,0.5-0.6,1.3-0.6,2.3v3.5c0,1.1,0.2,1.8,0.6,2.3c0.5,0.7,1.2,1,2.2,1c1,0,1.7-0.4,2.2-1.1c0.2-0.4,0.4-0.7,0.4-1.1C32.9,31.9,32.9,31.5,32.9,30.9zM20.7,12.5V8.3c0-0.9-0.3-1.4-0.9-1.4c-0.6,0-0.9,0.5-0.9,1.4v4.2c0,0.9,0.3,1.4,0.9,1.4C20.4,14,20.7,13.5,20.7,12.5zM35.1,27.6c0,3.1-0.2,5.5-0.5,7c-0.2,0.8-0.6,1.5-1.2,2c-0.6,0.5-1.3,0.8-2,0.9c-2.5,0.3-6.2,0.4-11.1,0.4s-8.7-0.1-11.1-0.4c-0.8-0.1-1.5-0.4-2.1-0.9c-0.6-0.5-1-1.2-1.2-2c-0.3-1.5-0.5-3.8-0.5-7c0-3.1,0.2-5.5,0.5-7c0.2-0.8,0.6-1.5,1.2-2c0.6-0.5,1.3-0.9,2.1-0.9c2.5-0.3,6.2-0.4,11.1-0.4s8.7,0.1,11.1,0.4c0.8,0.1,1.5,0.4,2.1,0.9c0.6,0.5,1,1.2,1.2,2C34.9,22.1,35.1,24.4,35.1,27.6zM15.1,2h2l-2.4,8v5.4h-2V10c-0.2-1-0.6-2.4-1.2-4.3c-0.5-1.4-0.9-2.6-1.3-3.8h2.1l1.4,5.3L15.1,2zM22.5,8.7v3.5c0,1.1-0.2,1.9-0.6,2.4c-0.5,0.7-1.2,1-2.1,1c-0.9,0-1.6-0.3-2.1-1c-0.4-0.5-0.6-1.3-0.6-2.4V8.7c0-1.1,0.2-1.9,0.6-2.3c0.5-0.7,1.2-1,2.1-1c0.9,0,1.6,0.3,2.1,1C22.3,6.8,22.5,7.6,22.5,8.7zM29.2,5.4v10h-1.8v-1.1c-0.7,0.8-1.4,1.2-2.1,1.2c-0.6,0-1-0.2-1.2-0.7C24,14.5,24,14,24,13.4V5.4h1.8v7.4c0,0.4,0,0.7,0,0.7c0,0.3,0.2,0.4,0.4,0.4c0.4,0,0.7-0.3,1.1-0.9V5.4C27.4,5.4,29.2,5.4,29.2,5.4z"/></svg>',
+      tiktok: '<svg viewBox="0 0 40 40"><path d="M36.1,11.7v5c-3.3,0-6.3-1-8.8-2.8v12.9c0,6.5-5.2,11.7-11.7,11.7c-2.4,0-4.6-0.7-6.5-2c0,0,0,0,0,0c-3.1-2.1-5.2-5.7-5.2-9.7c0-6.5,5.2-11.7,11.7-11.7c0.5,0,1.1,0,1.6,0.1v1.4c0,0,0,0,0,0v5c-0.5-0.2-1.1-0.3-1.6-0.3c-2.9,0-5.3,2.4-5.3,5.4c0,2.1,1.2,3.9,2.9,4.8c0.7,0.4,1.5,0.6,2.4,0.6c2.9,0,5.3-2.4,5.3-5.3V1.5h6.3v0.8c0,0.2,0.1,0.5,0.1,0.7c0.4,2.5,1.9,4.7,4,6c0,0,0.1,0.1,0.1,0.1c0,0-0.1-0.1-0.1-0.1c1.4,0.9,3,1.3,4.7,1.3V11.7"/></svg>',
+      x: '<svg viewBox="0 0 40 40"><path d="M36,36l-12.4-18.3,11.6-13.7h-4l-9.4,11-7.5-11H4.2l12,17.7-12.2,14.3h4l9.9-11.7,7.9,11.7h10.2,0ZM13,6.6l18.2,26.9h-4L9,6.6h4Z"/></svg>',
+      spotify: '<svg viewBox="0 0 40 40"><path d="M26.9,26.3c0-0.4-0.2-0.8-0.6-1c-2.6-1.5-5.6-2.3-9-2.3c-1.8,0-3.7,0.2-5.8,0.7c-0.6,0.1-0.8,0.5-0.8,1c0,0.3,0.1,0.5,0.3,0.7c0.2,0.2,0.4,0.3,0.7,0.3c0.1,0,0.3-0.1,0.7-0.2c1.8-0.4,3.4-0.5,4.9-0.5c3,0,5.7,0.7,8,2.1c0.3,0.1,0.5,0.2,0.7,0.2c0.3,0,0.5-0.1,0.7-0.3C26.8,26.8,26.9,26.6,26.9,26.3zM28.8,22c0-0.5-0.2-0.9-0.7-1.2c-3.2-1.9-6.8-2.8-11-2.8c-2,0-4.1,0.3-6.1,0.8c-0.6,0.2-1,0.6-1,1.3c0,0.3,0.1,0.6,0.4,0.9c0.2,0.2,0.5,0.4,0.9,0.4c0.1,0,0.3-0.1,0.7-0.2c1.6-0.4,3.3-0.7,5-0.7c3.7,0,7,0.8,9.8,2.5c0.3,0.2,0.6,0.3,0.8,0.3c0.3,0,0.6-0.1,0.9-0.4C28.7,22.6,28.8,22.3,28.8,22zM31,17c0-0.6-0.3-1.1-0.8-1.4c-1.7-1-3.6-1.7-5.9-2.2c-2.2-0.5-4.5-0.8-6.9-0.8c-2.7,0-5.2,0.3-7.3,0.9c-0.3,0.1-0.6,0.3-0.8,0.5c-0.2,0.2-0.3,0.6-0.3,1c0,0.4,0.1,0.8,0.4,1c0.3,0.3,0.6,0.4,1,0.4c0.1,0,0.4-0.1,0.8-0.2c1.8-0.5,3.8-0.7,6.2-0.7c2.1,0,4.2,0.2,6.2,0.7c2,0.5,3.7,1.1,5.1,1.9c0.3,0.2,0.5,0.2,0.8,0.2c0.4,0,0.7-0.1,1-0.4C30.8,17.8,31,17.4,31,17zM35.1,20c0,2.8-0.7,5.4-2.1,7.7c-1.4,2.4-3.3,4.2-5.6,5.6c-2.4,1.4-4.9,2.1-7.7,2.1c-2.8,0-5.4-0.7-7.7-2.1c-2.4-1.4-4.2-3.3-5.6-5.6S4.2,22.8,4.2,20s0.7-5.4,2.1-7.7S9.5,8,11.9,6.6s4.9-2.1,7.7-2.1c2.8,0,5.4,0.7,7.7,2.1s4.2,3.3,5.6,5.6C34.4,14.6,35.1,17.2,35.1,20z"/></svg>',
+      globe: '<svg viewBox="0 0 40 40"><path d="M20,3C10.6,3,3,10.6,3,20s7.6,17,17,17s17-7.6,17-17S29.4,3,20,3zM34.8,18.9h-6.2c-0.1-2.2-0.3-4.2-0.8-6.1c1.5-0.4,3-0.9,4.2-1.5c0.6,0.9,1.2,1.8,1.6,2.9C34.3,15.7,34.7,17.3,34.8,18.9zM25.7,26.7c-1.5-0.3-3.1-0.4-4.6-0.5v-5.1h5.4c-0.1,1.8-0.3,3.5-0.6,5.1C25.8,26.3,25.8,26.5,25.7,26.7zM14.2,26.2c-0.3-1.6-0.6-3.3-0.6-5.1h5.4v5.1c-1.6,0-3.2,0.2-4.6,0.5C14.2,26.5,14.2,26.3,14.2,26.2zM14.3,13.3c1.5,0.3,3.1,0.4,4.6,0.5v5.1h-5.4c0.1-1.8,0.3-3.5,0.6-5.1C14.2,13.7,14.2,13.5,14.3,13.3zM21.1,5.4C21.4,5.6,21.7,5.7,22,6c0.8,0.7,1.6,1.7,2.2,3c0.4,0.7,0.7,1.5,0.9,2.3c-1.3,0.2-2.7,0.4-4,0.4V5.4zM18,6c0.3-0.3,0.6-0.4,0.9-0.6v6.2c-1.4,0-2.8-0.2-4-0.4c0.3-0.8,0.6-1.6,0.9-2.3C16.5,7.7,17.2,6.7,18,6zM18.9,28.4v6.2c-0.3-0.1-0.6-0.3-0.9-0.6c-0.8-0.7-1.6-1.7-2.2-3c-0.4-0.7-0.7-1.5-0.9-2.3C16.2,28.6,17.5,28.4,18.9,28.4zM22,34c-0.3,0.3-0.6,0.4-0.9,0.6v-6.2c1.4,0,2.8,0.2,4,0.4c-0.3,0.8-0.6,1.6-0.9,2.3C23.5,32.3,22.8,33.3,22,34zM21.1,18.9v-5.1c1.6,0,3.2-0.2,4.6-0.5c0,0.2,0.1,0.4,0.1,0.5c0.3,1.6,0.6,3.3,0.6,5.1H21.1zM30.5,9.5c0,0,0.1,0.1,0.1,0.1c-1,0.4-2.2,0.8-3.4,1.1c-0.6-1.9-1.4-3.5-2.4-4.8c0.3,0.1,0.6,0.2,0.9,0.3C27.5,7.1,29.1,8.1,30.5,9.5zM14.2,6.3c0.3-0.1,0.6-0.2,0.9-0.3c-0.9,1.3-1.7,2.9-2.4,4.8c-1.2-0.3-2.3-0.7-3.4-1.1c0,0,0.1-0.1,0.1-0.1C10.9,8.1,12.5,7.1,14.2,6.3zM7.9,11.4c1.3,0.6,2.7,1.1,4.2,1.5c-0.4,1.9-0.7,3.9-0.8,6.1H5.2c0.1-1.6,0.5-3.2,1.1-4.7C6.8,13.2,7.3,12.3,7.9,11.4zM5.2,21.1h6.2c0.1,2.2,0.3,4.2,0.8,6.1c-1.5,0.4-3,0.9-4.2,1.5c-0.6-0.9-1.2-1.8-1.6-2.9C5.7,24.3,5.3,22.7,5.2,21.1zM9.5,30.5c0,0-0.1-0.1-0.1-0.1c1-0.4,2.2-0.8,3.4-1.1c0.6,1.9,1.4,3.5,2.4,4.8c-0.3-0.1-0.6-0.2-0.9-0.3C12.5,32.9,10.9,31.9,9.5,30.5zM25.8,33.7c-0.3,0.1-0.6,0.2-0.9,0.3c0.9-1.3,1.7-2.9,2.4-4.8c1.2,0.3,2.3,0.7,3.4,1.1c0,0-0.1,0.1-0.1,0.1C29.1,31.9,27.5,32.9,25.8,33.7zM32.1,28.6c-1.3-0.6-2.7-1.1-4.2-1.5c0.4-1.9,0.7-3.9,0.8-6.1h6.2c-0.1,1.6-0.5,3.2-1.1,4.7C33.2,26.8,32.7,27.7,32.1,28.6z"/></svg>',
+      email: '<svg viewBox="0 0 40 40"><path d="M38,13.8v16.8c0,1.4-1.1,2.5-2.5,2.5H4.5c-1.4,0-2.5-1.1-2.5-2.5V13.8h0v-3.4c0-1.4,1.1-2.5,2.5-2.5h31c1.4,0,2.5,1.1,2.5,2.5v3.4h0ZM4.5,30.8h31c0,0,.2,0,.2-.2v-14.6l-15,10.2c-.2.1-.4.2-.7.2s-.5,0-.7-.2L4.4,16v14.6c0,0,0,.2.2.2ZM35.5,10.2H4.5c0,0-.2,0-.2.2v2.7l15.6,10.6,15.6-10.6v-2.7c0,0,0-.2-.2-.2Z"/></svg>',
+    };
+
+    function renderLinks(){
+      document.getElementById('links').innerHTML = links.map((l,i) =>
+        `<a href="${l.url}" target="_blank" rel="noopener" class="link-btn anim d0${i+5}">
+          <span>${icons[l.icon]}</span>
+          <span class="label">${l.label}</span>
+          <span class="arrow">→</span>
+        </a>`
+      ).join('');
+    }
+    function renderSocials(){
+      document.getElementById('socialRow').innerHTML = socials.map(s =>
+        `<a href="${s.url}" target="_blank" rel="noopener" class="social-link" aria-label="${s.icon}">${icons[s.icon]}</a>`
+      ).join('');
+    }
+    function observe(){
+      const els = document.querySelectorAll('.anim');
+      const observer = new IntersectionObserver(e => { e.forEach(en => { if(en.isIntersecting){ en.target.classList.add('show'); observer.unobserve(en.target); } }); }, { threshold: .1 });
+      els.forEach(el => observer.observe(el));
+      setTimeout(() => els.forEach(el => { if(el.getBoundingClientRect().top < window.innerHeight) el.classList.add('show'); }), 50);
+    }
+    window.addEventListener('DOMContentLoaded', () => { renderLinks(); renderSocials(); observe(); });
+  </script>
+</body>
+</html>
